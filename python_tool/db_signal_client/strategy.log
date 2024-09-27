@@ -1,0 +1,126 @@
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': False, 'open_price': 5023.0, 'open_time': 211800, 'direction': '1', 'close_price': 5025.0, 'close_time': 211900}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': True, 'open_price': 5025.0, 'open_time': 211900, 'direction': '1', 'close_price': 5016.0, 'close_time': 215900}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': False, 'open_price': 5016.0, 'open_time': 215900, 'direction': '1', 'close_price': 5028.0, 'close_time': 222900}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': False, 'open_price': 5018.0, 'open_time': 224200, 'direction': '1', 'close_price': 5019.0, 'close_time': 224300}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': False, 'open_price': 5019.0, 'open_time': 224300, 'direction': '1', 'close_price': 5062.0, 'close_time': 90500}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': True, 'open_price': 5062.0, 'open_time': 90500, 'direction': '1', 'close_price': 5039.0, 'close_time': 93200}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': False, 'open_price': 5039.0, 'open_time': 93200, 'direction': '1', 'close_price': 5058.0, 'close_time': 95200}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': True, 'open_price': 5058.0, 'open_time': 95200, 'direction': '1', 'close_price': 5055.0, 'close_time': 95400}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': True, 'open_price': 5055.0, 'open_time': 95400, 'direction': '1', 'close_price': 5036.0, 'close_time': 100500}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': False, 'open_price': 5003.0, 'open_time': 134400, 'direction': '0', 'close_price': 4997.0, 'close_time': 135200}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': True, 'open_price': 4997.0, 'open_time': 135200, 'direction': '1', 'close_price': 4987.0, 'close_time': 143000}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': False, 'open_price': 4987.0, 'open_time': 143000, 'direction': '1', 'close_price': 5030.0, 'close_time': 210600}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': True, 'open_price': 5030.0, 'open_time': 210600, 'direction': '1', 'close_price': 5023.0, 'close_time': 211800}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': False, 'open_price': 5023.0, 'open_time': 211800, 'direction': '1', 'close_price': 5025.0, 'close_time': 211900}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': True, 'open_price': 5025.0, 'open_time': 211900, 'direction': '1', 'close_price': 5016.0, 'close_time': 215900}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': False, 'open_price': 5016.0, 'open_time': 215900, 'direction': '1', 'close_price': 5028.0, 'close_time': 222900}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': False, 'open_price': 5018.0, 'open_time': 224200, 'direction': '1', 'close_price': 5019.0, 'close_time': 224300}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': False, 'open_price': 5019.0, 'open_time': 224300, 'direction': '1', 'close_price': 5062.0, 'close_time': 90500}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': True, 'open_price': 5062.0, 'open_time': 90500, 'direction': '1', 'close_price': 5039.0, 'close_time': 93200}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': False, 'open_price': 5039.0, 'open_time': 93200, 'direction': '1', 'close_price': 5058.0, 'close_time': 95200}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': True, 'open_price': 5058.0, 'open_time': 95200, 'direction': '1', 'close_price': 5055.0, 'close_time': 95400}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': True, 'open_price': 5055.0, 'open_time': 95400, 'direction': '1', 'close_price': 5036.0, 'close_time': 100500}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': False, 'open_price': 5003.0, 'open_time': 134400, 'direction': '0', 'close_price': 4997.0, 'close_time': 135200}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - close_pos code:{'code': 'eg2205', 'flag': True, 'open_price': 4997.0, 'open_time': 135200, 'direction': '1', 'close_price': 4987.0, 'close_time': 143000}
+[2022-02-23 14:18:18][    INFO][cta] - MainThread - total code:-74.0
+[2022-02-23 14:51:00][    INFO][cta] - MainThread - total code:0
+[2022-02-23 15:16:11][    INFO][cta] - MainThread - close_all_position pos_dict:{}
+[2022-02-23 15:16:11][    INFO][cta] - MainThread - total code:0
+[2022-02-23 15:17:33][    INFO][cta] - MainThread - close_all_position pos_dict:{}
+[2022-02-23 15:17:33][    INFO][cta] - MainThread - total code:0
+[2022-02-23 15:17:58][    INFO][cta] - MainThread - close_all_position pos_dict:{}
+[2022-02-23 15:17:58][    INFO][cta] - MainThread - total code:0
+[2022-02-23 15:28:42][    INFO][cta] - MainThread - close_all_position pos_dict:{}
+[2022-02-23 15:28:42][    INFO][cta] - MainThread - total code:0
+[2022-02-23 15:41:17][    INFO][cta] - MainThread - total code:0
+[2022-02-23 15:42:04][    INFO][cta] - MainThread - total code:0
+[2022-02-23 15:42:26][    INFO][cta] - MainThread - total code:0
+[2022-02-24 09:56:22][    INFO][cta] - MainThread - total code:0
+[2022-02-24 09:57:58][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:01:25][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:04:28][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:05:11][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:05:16][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:05:49][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:06:01][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:07:12][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:07:34][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:07:46][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:08:36][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:09:14][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:10:23][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:10:44][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:11:25][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:11:31][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:11:52][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:12:12][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:12:36][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:12:43][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:13:04][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:13:17][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:14:04][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:15:08][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:15:18][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:15:30][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:16:05][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:16:17][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:17:20][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:17:51][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:18:07][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:18:34][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:18:51][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:19:44][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:20:09][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:20:47][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:23:50][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:24:16][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:25:37][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:31:03][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:32:15][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:33:34][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:34:13][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:35:07][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:36:17][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:38:54][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:42:26][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:42:55][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:44:43][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:45:26][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:45:35][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:46:00][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:46:13][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:47:44][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:48:35][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:50:02][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:51:33][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:52:04][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:53:20][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:54:50][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:55:27][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:57:03][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:57:53][    INFO][cta] - MainThread - total code:0
+[2022-02-24 10:59:07][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:00:13][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:01:52][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:02:40][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:04:19][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:04:48][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:09:04][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:09:34][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:10:01][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:10:53][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:11:43][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:17:53][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:20:11][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:20:47][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:21:13][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:22:34][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:22:54][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:23:47][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:24:14][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:24:33][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:24:57][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:25:07][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:25:22][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:25:30][    INFO][cta] - MainThread - total code:0
+[2022-02-24 11:25:47][    INFO][cta] - MainThread - total code:0

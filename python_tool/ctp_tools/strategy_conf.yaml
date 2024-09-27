@@ -1,0 +1,11 @@
+broker01:
+  #策略账号
+  account: zhong_account
+  #和交易系统通讯源
+  source_name: ctp
+  #控制端口
+  rpc_port: 60149
+  #策略主文件
+  strategy_python: strategy
+  debug: true
+

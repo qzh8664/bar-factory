@@ -1,0 +1,78 @@
+{
+  "mysql": {
+    "ip": "172.10.19.26",
+    "user": "root",
+    "password": "92rU4QGqMus6eEoZ",
+    "schema": "ctp",
+    "port": 3307
+  },
+  "log_comment": "level: trace 0 debug 1 info 2 warn 3 err 4 critical 5 off 6",
+  "log_level": 2,
+  "mongodb": {
+    "sample_uri": "mongodb://root:gpxuB5n70QH25iCP@192.168.1.26:27018",
+    "uri_11": "mongodb://admin:XydMongo%40123999@1.94.16.48:27017/admin?appName=FutureMd",
+    "uri_prod": "mongodb://root:gpxuB5n70QH25iCP@192.168.1.44:27019",
+    "common_uri_prod": "mongodb://root:gpxuB5n70QH25iCP@192.168.1.44:27019",
+    "uri_118": "mongodb://admin:GHfC667teH@114.80.156.126:27018",
+    "common_uri": "mongodb://xyd_quant:9hYiAs21@101.132.26.122:27017",
+    "uri": "mongodb://root:gpxuB5n70QH25iCP@192.168.1.126:27018",
+    "common_uri_119": "mongodb://root:gpxuB5n70QH25iCP@192.168.1.126:27018",
+    "uri_vbar_prod": "mongodb://admin:XydMongo%40123999@1.94.16.48:27017/admin?appName=FutureMd",
+    "common_uri_vbar_prod": "mongodb://admin:XydMongo%40123999@1.94.16.48:27017/admin?appName=FutureMd"
+  },
+  "module_list_all_example": [
+    "imbalance_bar_contain",
+    "minute_tick_contain",
+    "price_chg_contain",
+    "volume_parser_contain",
+    "csv_volume_bar_new_contain",
+    "spreed_volume_parser_contain",
+    "spreed_time_bar_contain",
+    "csv_main_code_volume_bar_contain",
+    "CsvVolumeBarTickSplitContain"
+  ],
+  "module_list22": [
+    "spreed_time_bar_contain",
+    "spreed_volume_parser_contain",
+    "csv_volume_bar_new_contain",
+    "CsvVolumeBarTickSplitContain"
+  ],
+  "module_list": [
+    "spreed_minute_bar_contain"
+  ],
+  "db_type_example": [
+    "mysql",
+    "mongo"
+  ],
+  "db_type": "mysql",
+  "batch_size": 2,
+  "is_spreed_tick_csv1": true,
+  "volume_bar_hold_size_bak": [
+    1,
+    5,
+    30,
+    60
+  ],
+  "volume_bar_hold_size": [
+    1,
+    5,
+    15,
+    30,
+    60
+  ],
+  "csv_file_path": "/sdb_data/tick_data/tick_csv/",
+  "spreed_volume_hold_size": [
+    1,
+    5,
+    15,
+    30,
+    60
+  ],
+  "spreed_time_hold_size": [
+    1,
+    5,
+    15,
+    30,
+    60
+  ]
+}

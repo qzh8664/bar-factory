@@ -1,0 +1,10 @@
+{
+  "log_comment": "level: trace 0 debug 1 info 2 warn 3 err 4 critical 5 off 6",
+  "log_level": 2,
+  "mongodb": {
+    "uri": "mongodb://admin:GHfC6@172.10.19.26:27018",
+    "common_uri": "mongodb://admin:GHfC6@172.10.19.26:27018"
+  },
+  "tonglian_url": "mdl02.datayes.com:19010",
+  "tonglian_token": "91700F28A703111BD464D72A9DBF9E57"
+}

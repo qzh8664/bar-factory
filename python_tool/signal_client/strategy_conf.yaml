@@ -1,0 +1,28 @@
+#策略名称
+simpt02:
+  #策略账号
+  account: signal_account
+  #策略主文件
+  strategy_python: strategy
+  #调用参数
+  param: none
+  #是否使用信号交易
+  is_use_signal: true
+#
+##策略名称
+#simpt04:
+#  #策略账号
+#  account: xiaoyu_account_1
+#  #策略主文件
+#  strategy_python: strategy_xiaoyu
+#  #调用参数
+#  param: zsy_20230823
+#
+##策略名称
+#simpt05:
+#  #策略账号
+#  account: xiaoyu_account_2
+#  #策略主文件
+#  strategy_python: strategy_xiaoyu
+#  #调用参数
+#  param: zsy_20230824

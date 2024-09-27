@@ -1,0 +1,146 @@
+2024-09-03 16:37:13,395 - python_tool.common.log_tool - INFO - begin query_symbol_task
+2024-09-03 16:37:16,235 - python_tool.common.log_tool - INFO - 初始化tqsdk耗时2.8402543000411242秒
+2024-09-03 16:37:17,424 - python_tool.common.log_tool - INFO - symbol_info sharpe(3598, 27)
+2024-09-03 16:37:17,432 - python_tool.common.log_tool - INFO - end query_symbol_task
+2024-09-03 16:37:54,310 - python_tool.common.log_tool - INFO - begin query_symbol_task
+2024-09-03 16:37:57,260 - python_tool.common.log_tool - INFO - 初始化tqsdk耗时2.9495421000756323秒
+2024-09-03 16:37:58,489 - python_tool.common.log_tool - INFO - symbol_info sharpe(3598, 27)
+2024-09-03 16:37:58,493 - python_tool.common.log_tool - INFO - end query_symbol_task
+2024-09-03 16:43:33,427 - python_tool.common.log_tool - INFO - begin query_symbol_task
+2024-09-03 16:43:36,311 - python_tool.common.log_tool - INFO - 初始化tqsdk耗时2.882585900137201秒
+2024-09-03 16:43:37,479 - python_tool.common.log_tool - INFO - symbol_info sharpe(3598, 27)
+2024-09-03 16:43:37,482 - python_tool.common.log_tool - INFO - end query_symbol_task
+2024-09-03 16:44:37,496 - python_tool.common.log_tool - INFO - begin query_symbol_task
+2024-09-03 16:44:40,239 - python_tool.common.log_tool - INFO - 初始化tqsdk耗时2.743223200086504秒
+2024-09-03 16:44:41,416 - python_tool.common.log_tool - INFO - symbol_info sharpe(3598, 27)
+2024-09-03 16:44:41,420 - python_tool.common.log_tool - INFO - end query_symbol_task
+2024-09-03 17:07:40,282 - python_tool.common.log_tool - INFO - begin query_symbol_task
+2024-09-03 17:07:46,349 - python_tool.common.log_tool - INFO - 初始化tqsdk耗时6.06664410000667秒
+2024-09-03 17:07:47,643 - python_tool.common.log_tool - INFO - symbol_info sharpe(3598, 27)
+2024-09-03 17:07:47,651 - python_tool.common.log_tool - INFO - end query_symbol_task
+2024-09-03 17:08:56,162 - python_tool.common.log_tool - INFO - begin query_symbol_task
+2024-09-03 17:08:58,870 - python_tool.common.log_tool - INFO - 初始化tqsdk耗时2.707727000117302秒
+2024-09-03 17:09:00,049 - python_tool.common.log_tool - INFO - symbol_info sharpe(3598, 27)
+2024-09-03 17:09:00,053 - python_tool.common.log_tool - INFO - end query_symbol_task
+2024-09-03 17:16:45,863 - python_tool.common.log_tool - INFO - begin query_symbol_task
+2024-09-03 17:16:48,575 - python_tool.common.log_tool - INFO - 初始化tqsdk耗时2.711339700035751秒
+2024-09-03 17:16:49,764 - python_tool.common.log_tool - INFO - symbol_info sharpe(3598, 27)
+2024-09-03 17:16:49,769 - python_tool.common.log_tool - INFO - end query_symbol_task
+2024-09-03 17:16:52,018 - python_tool.common.log_tool - ERROR - 插入合约交易参数出错 ex:cannot encode object: datetime.date(2023, 1, 3), of type: <class 'datetime.date'>
+2024-09-03 17:16:52,053 - python_tool.common.log_tool - ERROR - Traceback: Traceback (most recent call last):
+  File "D:\ctp\ubuntu\ubuntu_obj\sim_trader_server\python_tool\common_update_tool\make_spreed_contract.py", line 59, in make_contract_info
+    self.mong_client.get_database('share_db').get_collection('spreader_contract_info').bulk_write(
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\_csot.py", line 107, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 569, in bulk_write
+    bulk_api_result = blk.execute(write_concern, session)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\bulk.py", line 576, in execute
+    return self.execute_command(generator, write_concern, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\bulk.py", line 443, in execute_command
+    client._retryable_write(self.is_retryable, retryable_bulk, session, bulk=self)
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1523, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1421, in _retry_with_session
+    return self._retry_internal(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\_csot.py", line 107, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1462, in _retry_internal
+    ).run()
+      ^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 2315, in run
+    return self._read() if self._is_read else self._write()
+                                              ^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 2423, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\bulk.py", line 432, in retryable_bulk
+    self._execute_command(
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\bulk.py", line 378, in _execute_command
+    result, to_send = bwc.execute(cmd, ops, client)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\message.py", line 963, in execute
+    request_id, msg, to_send = self.__batch_command(cmd, docs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\message.py", line 953, in __batch_command
+    request_id, msg, to_send = _do_batched_op_msg(
+                               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\message.py", line 1352, in _do_batched_op_msg
+    return _batched_op_msg(operation, command, docs, ack, opts, ctx)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+bson.errors.InvalidDocument: cannot encode object: datetime.date(2023, 1, 3), of type: <class 'datetime.date'>
+
+2024-09-03 17:18:34,441 - python_tool.common.log_tool - INFO - begin query_symbol_task
+2024-09-03 17:18:40,399 - python_tool.common.log_tool - INFO - 初始化tqsdk耗时5.956626999890432秒
+2024-09-03 17:18:41,700 - python_tool.common.log_tool - INFO - symbol_info sharpe(3598, 27)
+2024-09-03 17:18:41,708 - python_tool.common.log_tool - INFO - end query_symbol_task
+2024-09-03 17:23:39,036 - python_tool.common.log_tool - ERROR - 插入合约交易参数出错 ex:cannot encode object: datetime.date(2023, 1, 3), of type: <class 'datetime.date'>
+2024-09-03 17:23:40,363 - python_tool.common.log_tool - ERROR - Traceback: Traceback (most recent call last):
+  File "D:\ctp\ubuntu\ubuntu_obj\sim_trader_server\python_tool\common_update_tool\make_spreed_contract.py", line 59, in make_contract_info
+    self.mong_client.get_database('share_db').get_collection('spreader_contract_info').bulk_write(
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\_csot.py", line 107, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 569, in bulk_write
+    bulk_api_result = blk.execute(write_concern, session)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\bulk.py", line 576, in execute
+    return self.execute_command(generator, write_concern, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\bulk.py", line 443, in execute_command
+    client._retryable_write(self.is_retryable, retryable_bulk, session, bulk=self)
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1523, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1421, in _retry_with_session
+    return self._retry_internal(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\_csot.py", line 107, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1462, in _retry_internal
+    ).run()
+      ^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 2315, in run
+    return self._read() if self._is_read else self._write()
+                                              ^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 2423, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\bulk.py", line 432, in retryable_bulk
+    self._execute_command(
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\bulk.py", line 378, in _execute_command
+    result, to_send = bwc.execute(cmd, ops, client)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\message.py", line 963, in execute
+    request_id, msg, to_send = self.__batch_command(cmd, docs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\message.py", line 953, in __batch_command
+    request_id, msg, to_send = _do_batched_op_msg(
+                               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xyd\AppData\Roaming\Python\Python311\site-packages\pymongo\message.py", line 1352, in _do_batched_op_msg
+    return _batched_op_msg(operation, command, docs, ack, opts, ctx)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+bson.errors.InvalidDocument: cannot encode object: datetime.date(2023, 1, 3), of type: <class 'datetime.date'>
+
+2024-09-03 17:26:15,577 - python_tool.common.log_tool - INFO - begin query_symbol_task
+2024-09-03 17:26:18,526 - python_tool.common.log_tool - INFO - 初始化tqsdk耗时2.9480065000243485秒
+2024-09-03 17:26:19,714 - python_tool.common.log_tool - INFO - symbol_info sharpe(3598, 27)
+2024-09-03 17:26:19,719 - python_tool.common.log_tool - INFO - end query_symbol_task
+2024-09-03 17:40:50,237 - python_tool.common.log_tool - INFO - begin query_symbol_task
+2024-09-03 17:40:56,109 - python_tool.common.log_tool - INFO - 初始化tqsdk耗时5.871379399904981秒
+2024-09-03 17:40:57,454 - python_tool.common.log_tool - INFO - symbol_info sharpe(3598, 27)
+2024-09-03 17:40:57,466 - python_tool.common.log_tool - INFO - end query_symbol_task
+2024-09-03 17:44:12,911 - python_tool.common.log_tool - INFO - begin query_symbol_task
+2024-09-03 17:44:16,018 - python_tool.common.log_tool - INFO - 初始化tqsdk耗时3.106322699924931秒
+2024-09-03 17:44:17,175 - python_tool.common.log_tool - INFO - symbol_info sharpe(3598, 27)
+2024-09-03 17:44:17,180 - python_tool.common.log_tool - INFO - end query_symbol_task
+2024-09-04 15:40:25,295 - python_tool.common.log_tool - INFO - begin query_symbol_task
+2024-09-04 15:40:28,260 - python_tool.common.log_tool - INFO - 初始化tqsdk耗时2.964486400131136秒
+2024-09-04 15:40:29,449 - python_tool.common.log_tool - INFO - symbol_info sharpe(3598, 27)
+2024-09-04 15:40:29,458 - python_tool.common.log_tool - INFO - end query_symbol_task

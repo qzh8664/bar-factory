@@ -1,0 +1,31 @@
+{
+  "mysql": {
+    "ip": "172.10.19.26",
+    "user": "root",
+    "password": "92rU4QGqMus6eEoZ",
+    "schema": "sim_trade",
+    "port": 3307
+  },
+  "oracle": {
+    "server": "172.180.3.147:1521/ctp2hw",
+    "user": "devops1",
+    "password": "8Jd1n62Da12"
+  },
+  "md_account": {
+    "uri": "tcp://180.168.146.187:10211",
+    "user": "",
+    "broker": "",
+    "password": ""
+  },
+  "log_comment": "level: trace 0 debug 1 info 2 warn 3 err 4 critical 5 off 6",
+  "log_level": 2,
+  "server": {
+    "tcp_port": 7666,
+    "server_port": 7668,
+    "pub_port": 7669
+  },
+  "public": {
+    "is_back": "True"
+  },
+  "bar_type": "FUTURES"
+}

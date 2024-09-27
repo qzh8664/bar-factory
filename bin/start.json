@@ -1,0 +1,12 @@
+[
+  {
+    "name": "bar_csv",
+    "args": "",
+    "script": "bar_csv",
+    "exec_interpreter": "",
+    "exec_mode": "fork",
+    "max_memory_restart": "3000M",
+    "error_file": "../log/bar_csv_error.log",
+    "out_file": "../log/bar_csv_out.log"
+  }
+]

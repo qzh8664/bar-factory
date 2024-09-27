@@ -1,0 +1,116 @@
+app:
+common_mongodb:
+  dbname: share_db
+  uri: mongodb://admin:GHfC667teH@114.80.156.126:27018
+    #uri: mongodb://admin:GHfC6@172.10.19.26:27018
+#报价过期时间间隔
+order_cancel_interval: 10
+#报价价格在基础价格上的增加幅度
+price_tick_multiplier: 3
+
+zmq_server_url: tcp://*:55001
+zmq_pub_url: tcp://*:55002
+
+#撮合时间间隔配置
+order_math:
+  fixed_time: 500
+#各个定时任务运行时间配置cron格式
+schedule_time:
+  #持仓结算
+  calc_postion: "0/10 * * * * * *"
+  #日终查询结算价
+  qry_settlement_price: "0 25 15 * * * *"
+  #日终任务
+  end_of_day: "0 45 15 * * * *"
+  #同步合约手续费任务
+  qry_commission_rate: "0 36 11 * * * *"
+
+account:
+  #固定为行情配置
+  md_account:
+    uri: tcp://180.168.146.187:10211
+    user: "165399"
+    broker: "9999"
+    password: "b123456"
+    source: ctp
+    type: md
+    auth_code: "0000000000000000"
+    app_id: "simnow_client_test"
+    product_info: "mytest"
+    need_auth: True
+  rh_account:
+    #    uri: tcp://180.168.146.187:10201
+    uri: tcp://180.166.2.60:50001
+    user: "xhf"
+    broker: "RohonReal"
+    password: "xyd102938"
+    #    除了md_account 其他账号项目配置和source下配置的源一致
+    source: ctp
+    type: td
+    auth_code: "BYpg7fEBXXv6V3e8"
+    app_id: "client_tac_1.0.0"
+    product_info: "client_tac_1.0.0"
+    need_auth: True
+source:
+  #普通源配置
+  ctp:
+    log:
+      #level:trace 0 debug 1 info 2 warn 3 err 4  critical 5 off 6
+      level: 2
+      log_file: ./log/rh_trade.log
+      log_name: rh_trade
+    mongodb:
+      dbname: rh_trade
+      uri: uri: mongodb://root:X1suipwKVfDlPGgx@123.60.182.154:27018 
+risk_control:
+  # 最大仓位
+  MarginOccupancyPeer: 1
+  # 合约最大保证金倍率
+  CodeMarginOccupancyMagnification: 3
+  # 在XX分钟内重复多空，禁止合约交易
+  LongShortControlMinus: 5
+  # 每日最多撤单次数
+  MaxNumberOfCancelOrder: 100
+  # 每日最多报单次数
+  MaxNumberOfOrder: 500
+
+
+#  md_account:
+#    uri: tcp://180.168.146.187:10211
+#    user: "165399"
+#    broker: "9999"
+#    password: "b123456"
+#    source: ctp
+#    type: md
+#    auth_code: "0000000000000000"
+#    app_id: "simnow_client_test"
+#    product_info: "mytest"
+#    need_auth: True
+
+#  dev_account:
+#    #    uri: tcp://180.168.146.187:10201
+#    uri: tcp://180.168.146.187:10201
+#    user: "189409"
+#    broker: "9999"
+#    password: "!liangqi123"
+#    #    除了md_account 其他账号项目配置和source下配置的源一致
+#    source: ctp
+#    type: td
+#    auth_code: "0000000000000000"
+#    app_id: "simnow_client_test"
+#    product_info: "mytest"
+#    need_auth: True
+#  test_account:
+#    #    uri: tcp://180.168.146.187:10201
+#    uri: tcp://180.168.146.187:10201
+#    user: "196125"
+#    broker: "9999"
+#    password: "#liangqi123"
+#    #    除了md_account 其他账号项目配置和source下配置的源一致
+#    source: ctp
+#    type: td
+#    auth_code: "0000000000000000"
+#    app_id: "simnow_client_test"
+#    product_info: "mytest"
+#    need_auth: True
+

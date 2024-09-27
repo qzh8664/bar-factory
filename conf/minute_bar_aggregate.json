@@ -1,0 +1,29 @@
+{
+  "mysql": {
+    "ip": "172.10.19.26",
+    "user": "root",
+    "password": "92rU4QGqMus6eEoZ",
+    "schema": "ctp",
+    "port": 3307
+  },
+  "log_comment": "level: trace 0 debug 1 info 2 warn 3 err 4 critical 5 off 6",
+  "log_level": 2,
+  "mongodb": {
+    "uri": "mongodb://admin:GHfC6@172.10.19.26:27018",
+    "common_uri": "mongodb://admin:GHfC6@172.10.19.26:27018"
+  },
+  "module_list_all_example": [
+    "imbalance_bar_contain",
+    "minute_tick_contain",
+    "price_chg_contain",
+    "volume_parser_contain"
+  ],
+  "module_list": [
+    "minute_tick_contain"
+  ],
+  "db_type_example": ["mysql","mongo"],
+  "db_type": "mysql",
+  "batch_size": 2000,
+  "csv_file_path":  "/home/ctp_dev/tick_data/tick_csv",
+  "base_dir": "/data1/minute_csv_test"
+}

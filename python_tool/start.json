@@ -1,0 +1,13 @@
+[
+  {
+    "name": "volume_bar_redis_agent",
+    "args": "-m volume_bar_redis_agent",
+    "script": "python",
+    "max_restarts": "2",
+    "exec_interpreter": "",
+    "exec_mode": "fork",
+    "max_memory_restart": "1000M",
+    "error_file": "./volume_bar_redis_agent/log/ctp_app-err.log",
+    "out_file": "./volume_bar_redis_agent/log/ctp_app-out.log"
+  }
+]

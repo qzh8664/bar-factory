@@ -1,0 +1,42 @@
+在strategy_conf.yaml文件中配置相关策略信息
+格式如下:
+#策略名称
+simpt02:
+  #策略账号
+  account: account1
+  #和交易系统通讯源
+  source_name: ctp
+  #控制端口
+  rpc_port: 50247
+  #策略主文件
+  strategy_python: strategy
+  debug: true
+策略放到strategy目录下,策略文件名为 配置文件中的  strategy_python 项
+策略类固定为Strategy，标准策略如下
+class Strategy:
+    def __init__(self, logger, client):
+        self.logger = logger
+        self.client = client
+        self.direct = dict()
+
+    def on_init(self):
+        self.client.subscribe(['CJ205', 'FG205', 'MA205', 'OI205''])
+
+    @route('on_open')
+    def on_open(self, date):
+        self.logger.info('on_open')
+        print(date)
+
+    @route('on_bar')
+    def on_bar(self, date):
+        self.logger.info("get on_bar:%r", date)
+
+
+    @route('tick')
+    def on_tick(self, date):
+        self.logger.info('on_tick')
+
+    def on_switch_day(self):
+        self.logger.info('on_switch_day')
+
+启动命令:python -m ctp_client simpt03(策略名称,与配置文件中的相对应)

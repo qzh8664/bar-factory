@@ -1,0 +1,101 @@
+{
+  "md_account": {
+    "uri": "tcp://210.5.150.195:41215",
+    "user": "",
+    "broker": "",
+    "password": ""
+  },
+  "mysql": {
+    "ip": "172.10.19.26",
+    "user": "root",
+    "password": "92rU4QGqMus6eEoZ",
+    "schema": "ctp",
+    "port": 3307
+  },
+  "log_comment": "level: trace 0 debug 1 info 2 warn 3 err 4 critical 5 off 6",
+  "log_level": 0,
+  "pub_url": "tcp://*:35559",
+  "server_url": "tcp://*:35560",
+  "mongodb": {
+    "uri_bak": "mongodb://admin:GHfC6@172.10.19.26:27018",
+    "1uri": "mongodb://root:gpxuB5n70QH25iCP@192.168.1.26:27018",
+    "1common_uri": "mongodb://root:gpxuB5n70QH25iCP@192.168.1.26:27018",
+    "common_uri_bak": "mongodb://root:gpxuB5n70QH25iCP@71.131.244.138:27018/",
+    "uri": "mongodb://root:gpxuB5n70QH25iCP@192.168.1.126:27018",
+    "common_uri": "mongodb://xyd_quant:9hYiAs21@101.132.26.122:27017",
+    "db_data_database": "share_db"
+  },
+  "redis_config": {
+    "uri": "1.94.67.26",
+    "uri2": "192.168.1.77",
+    "redis_password": "Y75ATUCD12z",
+    "redis_password2": "",
+    "port": 6379
+  },
+  "rabbitmq_config": {
+    "host": "101.132.26.122",
+    "port": 5672,
+    "username": "xyd_quant",
+    "password": "j(837V",
+    "exchange": "gdb.vbar_factor_pub"
+  },
+  "module_list_example": [
+    "price_chg_contain",
+    "minute_tick_contain",
+    "volume_parser_contain",
+    "trunc_minute_tick_contain",
+    "tick_slices_contain",
+    "day_bar_contain",
+    "spreed_volume_parser_contain",
+    "spreed_trunc_minute_tick_contain",
+    "spreed_volume_parser_contain",
+    "spreed_time_bar_contain",
+    "minute_tick_contain",
+    "day_bar_contain",
+    "volume_parser_contain",
+    "tick_publisher_contain",
+    "SpreadMinBar_contain",
+    "main_code_volume_bar_contain",
+    "main_code_time_bar_contain",
+    "VolumeBarSplitTickContain"
+  ],
+  "module_list": [
+    "spreed_minute_bar_contain",
+    "VolumeBarSplitTickContain",
+    "trunc_minute_tick_contain"
+  ],
+  "db_type_example": [
+    "mysql",
+    "mongo"
+  ],
+  "db_type": "mysql",
+  "batch_size": 3,
+  "volume_bar_hold_size": [
+    1,
+    5,
+    15,
+    30,
+    60
+  ],
+  "trunc_minute_ahead_of_time_second": 0,
+  "m_end_time_ahead_of_time_second": 10,
+  "csv_file_path": "/data1/tick_csv_2",
+  "tick_slices": 5000,
+  "pub_interval": 1,
+  "redis_interval": 30,
+  "tick_redis_interval": 20,
+  "spreed_volume_hold_size": [
+    1,
+    5,
+    15,
+    30,
+    60
+  ],
+  "spreed_time_hold_size": [
+    1,
+    5,
+    15,
+    30,
+    60
+  ]
+}

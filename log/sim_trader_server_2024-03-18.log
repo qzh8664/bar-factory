@@ -1,0 +1,4 @@
+[2024-03-18 06:59:15.845] [sim_trade] [info] [trade_context.cpp:203] enter function init_mysql
+[2024-03-18 06:59:15.845] [sim_trade] [info] [trade_context.cpp:217] mysql_url:172.10.19.26, user:root, password:92rU4QGqMus6eEoZ, port:3307, Schema:sim_trade
+[2024-03-18 06:59:15.845] [sim_trade] [info] [trade_context.cpp:218] exit function init_mysql
+[2024-03-18 06:59:15.845] [sim_trade] [info] [InstrumentTradeConfig.cpp:110] enter function Init

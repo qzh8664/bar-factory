@@ -1,0 +1,1 @@
+INFO:main.client.JsqData:call on_account: {'account_id': '10006', 'available': 9219316.16, 'balance': 9915213.709999999, 'close_profit': -29350.0, 'commission': 774.89, 'front_id': 6353, 'margin': 672027.55, 'position_profit': -4255.0, 'pre_balance': 9949593.6, 'session_id': 357, 'user_account': 'timing_and_factor_account'}.

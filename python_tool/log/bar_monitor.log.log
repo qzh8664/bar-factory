@@ -1,0 +1,28 @@
+2024-08-27 13:21:16,374 - common.log_tool - WARNING - name环境,VOLUME_BAR 数据合约:AP410 begin_str:09:00 异常
+2024-08-27 13:21:41,870 - common.log_tool - WARNING - name环境,VOLUME_BAR 数据合约:AP410 begin_str:09:00 异常
+2024-08-27 13:24:54,399 - common.log_tool - WARNING - name环境,VOLUME_BAR 数据合约:AP410 end_str:2024-08-27 11:29:47 异常
+2024-08-27 13:42:00,801 - common.log_tool - WARNING - 测试环境126环境,TIME_BAR 数据合约:AP410 end_str:2024-08-27 13:40:00 异常
+2024-08-27 13:42:03,324 - common.log_tool - WARNING - 中金.4环境,TIME_BAR 数据合约:AP410 end_str:2024-08-27 13:41:00 异常
+2024-08-27 13:42:07,788 - common.log_tool - WARNING - 张江机房44环境,TIME_BAR 数据合约:AP410 end_str:2024-08-27 13:41:00 异常
+2024-08-27 13:42:09,914 - common.log_tool - WARNING - TAC老环境环境,TIME_BAR 数据合约:AP410 end_str:2024-08-27 13:41:00 异常
+2024-08-27 14:07:00,998 - common.log_tool - WARNING - 测试环境126环境,TIME_BAR 数据合约:AP410 end_str:2024-08-27 14:05:00 异常
+2024-08-27 14:07:03,099 - common.log_tool - WARNING - 中金.4环境,TIME_BAR 数据合约:AP410 end_str:2024-08-27 14:05:00 异常
+2024-08-27 14:07:07,631 - common.log_tool - WARNING - 张江机房44环境,TIME_BAR 数据合约:AP410 end_str:2024-08-27 14:06:00 异常
+2024-08-27 14:07:09,941 - common.log_tool - WARNING - TAC老环境环境,TIME_BAR 数据合约:AP410 end_str:2024-08-27 14:06:00 异常
+2024-08-27 14:13:00,631 - common.log_tool - WARNING - 测试环境126环境,TIME_BAR 数据合约:AP410 end_str:2024-08-27 14:11:00 异常
+2024-08-27 14:13:02,986 - common.log_tool - WARNING - 中金.4环境,TIME_BAR 数据合约:AP410 end_str:2024-08-27 14:11:00 异常
+2024-08-27 14:13:07,150 - common.log_tool - WARNING - 张江机房44环境,TIME_BAR 数据合约:AP410 end_str:2024-08-27 14:12:00 异常
+2024-08-27 14:13:08,699 - common.log_tool - WARNING - TAC新环境环境,TIME_BAR 数据合约:AP410 end_str:2024-08-27 14:12:00 异常
+2024-08-27 15:20:05,844 - common.log_tool - WARNING - 张江机房44环境,VOLUME_BAR 数据合约:T2412 end_str:2024-08-27 15:15:00 异常
+2024-08-27 15:20:08,813 - common.log_tool - WARNING - 中金.4环境,TIME_BAR 数据合约:T2412 begin_str:09:29 异常
+2024-08-27 15:20:12,137 - common.log_tool - WARNING - 中金.4环境,VOLUME_BAR 数据合约:T2412 end_str:2024-08-27 15:15:00 异常
+2024-08-27 15:20:13,450 - common.log_tool - WARNING - 测试环境126环境,VOLUME_BAR 数据合约:T2412 end_str:2024-08-27 15:15:00 异常
+2024-08-27 15:20:15,052 - common.log_tool - WARNING - TAC新环境环境,TIME_BAR 数据合约:T2412 begin_str:09:29 异常
+2024-08-27 15:20:16,694 - common.log_tool - WARNING - TAC新环境环境,VOLUME_BAR 数据合约:T2412 end_str:2024-08-27 15:15:00 异常
+2024-08-27 15:20:20,924 - common.log_tool - WARNING - 张江机房44环境,TIME_BAR 数据合约:T2412 begin_str:09:29 异常
+2024-08-27 15:20:22,117 - common.log_tool - WARNING - 测试环境126环境,TIME_BAR 数据合约:T2412 begin_str:09:29 异常
+2024-08-27 15:21:04,808 - common.log_tool - WARNING - TAC老环境环境,VOLUME_BAR 数据合约:AP410 begin_str:14:59 异常
+2024-08-28 02:40:01,833 - common.log_tool - WARNING - TAC新环境环境,TIME_BAR 数据合约:CF501 end_str:2024-08-28 09:00:00 异常
+2024-08-28 02:40:04,235 - common.log_tool - WARNING - 测试环境126环境,TIME_BAR 数据合约:ag2412 end_str:2024-08-28 02:28:00 异常
+2024-08-28 09:20:02,142 - common.log_tool - INFO - begin check_day_bar
+2024-08-28 09:20:02,763 - common.log_tool - WARNING - test环境,VOLUME_BAR length:8900 trade_date:2024-08-28 dominant_list:['cu2410', 'al2410', 'zn2410', 'pb2410', 'ni2410', 'sn2410', 'au2410', 'ag2412', 'rb2410', 'wr2409', 'hc2410', 'fu2411', 'bu2410', 'ru2501', 'sc2410', 'sp2501', 'nr2410', 'ss2410', 'lu2411', 'bc2410', 'a2501', 'b2410', 'bb2501', 'c2411', 'cs2411', 'fb2409', 'i2501', 'j2501', 'jd2410', 'jm2501', 'l2501', 'm2501', 'p2501', 'pp2501', 'v2501', 'y2501', 'eg2501', 'rr2410', 'eb2410', 'pg2410', 'lh2411', 'T2412', 'TF2412', 'TS2412', 'CF501', 'FG501', 'MA501', 'OI501', 'PM501', 'RI501', 'RM501', 'RS411', 'SF410', 'SM501', 'SR501', 'TA501', 'TC604', 'WH501', 'ZC501', 'CY409', 'AP410', 'CJ501', 'UR501', 'SA501', 'PF410', 'PK410', 'ME505', 'ER305', 'RO305', 'WS305', 'WT211', 'IC2409', 'IF2409', 'IH2409', 'IM2409', 'TL2412', 'si2411', 'ao2410', 'lc2411', 'br2410', 'ec2412', 'PX501', 'SH409'] 异常

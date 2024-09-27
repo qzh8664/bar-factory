@@ -1,0 +1,57 @@
+#策略名称
+simpt02:
+  #策略账号
+  account: zhong_account
+  #和交易系统通讯源
+  source_name: ctp
+  #控制端口
+  rpc_port: 60147
+  #策略主文件
+  strategy_python: strategy
+  debug: true
+
+broker01:
+  #策略账号
+  account: dev_account
+  #和交易系统通讯源
+  source_name: ctp
+  #控制端口
+  rpc_port: 60149
+  #策略主文件
+  strategy_python: strategy
+  debug: true
+
+mysql_client:
+  #策略账号
+  account: account_zhonghui
+  #和交易系统通讯源
+  source_name: ctp_rh
+  #控制端口
+  rpc_port: 50255
+  #策略主文件
+  strategy_python: mysql_strategy
+  debug: true
+  type: listen
+
+mysql_rh_client:
+  #策略账号
+  account: rh_momo_account
+  #和交易系统通讯源
+  source_name: ctp_rh
+  #控制端口
+  rpc_port: 50251
+  #策略主文件
+  strategy_python: mysql_strategy
+  debug: true
+  type: listen
+
+test_strategy:
+  #策略账号
+  account: dev_account
+  #和交易系统通讯源
+  source_name: ctp
+  #控制端口
+  rpc_port: 50255
+  #策略主文件
+  strategy_python: test_strategy
+  debug: true
